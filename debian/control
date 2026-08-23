@@ -1,0 +1,18 @@
+Source: live-config-gxde
+Section: utils
+Priority: optional
+Maintainer: gfdgd_xi <3025613752@qq.com>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.7.2
+Homepage: https://gitee.com/GXDE-OS/live-config-gxde
+
+Package: live-config-gxde
+Architecture: all
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ live-config
+Description: Support GXDM live config extra
+ Support GXDM live config extra
