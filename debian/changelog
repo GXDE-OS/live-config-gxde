@@ -1,5 +1,5 @@
-live-config-gxde (1.0.0) UNRELEASED; urgency=medium
+live-config-gxde (1.0.1) UNRELEASED; urgency=medium
 
-  * Initial release. 
+  * 禁止 Relogin
 
- -- gfdgd_xi <3025613752@qq.com>  Sun, 23 Aug 2026 21:26:16 +0800
+ -- gfdgd_xi <3025613752@qq.com>  Mon, 24 Aug 2026 15:34:48 +0800
