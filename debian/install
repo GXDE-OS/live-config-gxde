@@ -1,1 +1,1 @@
-live-autologin.conf /usr/lib/gxdm/gxdm.conf.d/
+gxdm.conf /etc
