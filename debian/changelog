@@ -1,5 +1,6 @@
 live-config-gxde (1.0.1) UNRELEASED; urgency=medium
 
   * 禁止 Relogin
+  * 清空 Autologin.Session，交由 gxdm 自动选择默认会话（避免固定进入 X11 的 deepin.desktop）
 
  -- gfdgd_xi <3025613752@qq.com>  Mon, 24 Aug 2026 15:34:48 +0800
